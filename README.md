@@ -1,16 +1,37 @@
-# React + Vite
+# MiniBlog Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application React pour parcourir des articles de blog, lire leurs commentaires,
+consulter les profils des auteurs, gérer des favoris et publier un article.
+Les données viennent de l'API JSONPlaceholder.
 
-Currently, two official plugins are available:
+## Technologies
+- React (Vite), React Router
+- Hooks : useState, useEffect, useContext, hook personnalisé useFetch
+- API : https://jsonplaceholder.typicode.com
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Installation
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Routes
+| Route | Page |
+|---|---|
+| / | Accueil |
+| /articles | Liste des articles + recherche |
+| /articles/:id | Détail d'un article |
+| /auteurs | Liste des auteurs |
+| /auteurs/:id | Profil d'un auteur |
+| /nouveau | Création d'un article |
+| /favoris | Articles favoris |
+| * | Page 404 |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Captures d'écran
+![Accueil](docs/accueil.png)
+![Articles](docs/articles.png)
+![Détail](docs/detail.png)
+![Favoris](docs/favoris.png)
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Auteur
+Youness
